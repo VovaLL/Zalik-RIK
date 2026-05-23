@@ -1,0 +1,30 @@
+{
+  "name": "react-native-theme-switcher-assignment",
+  "version": "1.0.0",
+  "private": true,
+  "main": "node_modules/expo/AppEntry.js",
+  "scripts": {
+    "start": "expo start",
+    "android": "expo start --android",
+    "ios": "expo start --ios",
+    "ios:xcode": "DEVELOPER_DIR=/Applications/Xcode.app/Contents/Developer expo start --ios",
+    "web": "expo start --web",
+    "lint": "eslint .",
+    "test": "node tests/theme.test.mjs"
+  },
+  "dependencies": {
+    "@expo/metro-runtime": "~3.2.3",
+    "@react-native-async-storage/async-storage": "1.23.1",
+    "expo": "~51.0.39",
+    "expo-status-bar": "~1.12.1",
+    "react": "18.2.0",
+    "react-dom": "18.2.0",
+    "react-native": "0.74.5",
+    "react-native-web": "~0.19.13"
+  },
+  "devDependencies": {
+    "@babel/core": "^7.24.0",
+    "eslint": "^8.57.0",
+    "eslint-config-expo": "~7.1.2"
+  }
+}
